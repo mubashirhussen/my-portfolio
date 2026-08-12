@@ -3,7 +3,7 @@
 A premium, interactive personal portfolio website showcasing my experience, skills, and projects in Full Stack Development, Data Science, Machine Learning, and Cloud Engineering.
 
 ## 🚀 Live Repository
-- **GitHub Repository:** https://github.com/mubashirhussen/myportfolio
+- **GitHub Repository:** https://github.com/mubashirhussen/my-portfolio
 
 ---
 
@@ -57,8 +57,8 @@ VITE_NTFY_TOPIC=mubashir_portfolio_contact
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mubashirhussen/myportfolio.git
-   cd myportfolio
+   git clone https://github.com/mubashirhussen/my-portfolio.git
+   cd my-portfolio
    ```
 
 2. Install dependencies:
