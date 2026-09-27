@@ -48,8 +48,12 @@ VITE_NTFY_TOPIC=mubashir_portfolio_contact
 - **Hero & About:** Brief professional pitch, personal links, and technical summary.
 - **Experience:** Internships at TAO Digital Solutions, CITD, Huebits, and NIT Trichy.
 - **Skills:** Categorized list covering Languages (Python, Java, SQL, C), Web Frameworks, Databases, Machine Learning (NLP, Sentence Transformers), Cloud (AWS, Azure), and Data Engineering (Apache Spark, Databricks).
-- **Projects:** Featured applications including *GuardianMail AI* (email security engine) and *AI Resume Screening System* (semantic candidate scoring).
-- **Certifications & Achievements:** Credentials and awards in DevOps, Google Cloud, and DSA.
+- **Projects:**
+  - **GuardianMail AI:** AI-powered Gmail threat intelligence & automated risk scoring platform.
+  - **Insta-Share:** Modern, interactive social media frontend application with authentication, home feeds, reels, and messaging. [Live Demo](https://instashare-olive.vercel.app) | [GitHub](https://github.com/mubashirhussen/Instashare)
+  - **AI Resume Screening System:** Semantic candidate matching and ranking using NLP, sentence embeddings, and NER.
+  - **E-Commerce Web Application:** Full-stack merchant platform with JWT auth and Stripe integration.
+- **Certifications & Achievements:** Credentials and awards in DevOps, Google Cloud, and 300+ DSA problem solutions.
 
 ---
 

@@ -80,6 +80,25 @@ export const portfolioData = {
     },
     others: [
       {
+        title: "Insta-Share",
+        subtitle: "Interactive Social Media Web Application",
+        problem: "Build a modern, interactive social media web application with responsive UI components, user authentication flow, real-time-style feed, messaging, and multi-format media uploads.",
+        tech: ["React.js", "JavaScript", "HTML5", "CSS3", "React Hooks", "React Router", "Responsive UI", "Component Architecture", "Vercel"],
+        description: "A modern, interactive frontend social media application engineered with React.js. Features full user authentication, home feeds with user stories, reel-style video feed, direct messaging, interactive profile dashboards, and media upload interfaces.",
+        details: [
+          "User Authentication UI: Login interface and user access flow with protected application experience.",
+          "Home Feed & Stories: User stories and social media posts with like, comment, share, and save interactions.",
+          "Reels Section: Video/reel-style content feed with category-based presentation and engagement metrics (views, interactions).",
+          "Direct Messaging: Conversation list, individual chat interface, message composition, and online/active user status.",
+          "Notifications: User interaction notifications and activity updates.",
+          "Create Post / Reel: Upload interface supporting image and video selection with multiple media format support.",
+          "Profile Page: Profile information, followers/following, posts and reels, saved and tagged content, and story highlights.",
+          "What I Learned: Designed reusable React components, managed complex UI state, structured a production-ready application, and implemented responsive layouts."
+        ],
+        githubLink: "https://github.com/mubashirhussen/Instashare",
+        liveLink: "https://instashare-olive.vercel.app"
+      },
+      {
         title: "AI Resume Screening System",
         problem: "Automate manual resume screening and improve candidate ranking accuracy dynamically against shifting job specifications.",
         tech: ["Python", "NLP", "Machine Learning", "Sentence Transformers", "all-mpnet-base-v2", "TF-IDF", "Cosine Similarity", "NER", "MySQL"],
