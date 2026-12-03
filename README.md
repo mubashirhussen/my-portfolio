@@ -49,10 +49,11 @@ VITE_NTFY_TOPIC=mubashir_portfolio_contact
 - **Experience:** Internships at TAO Digital Solutions, CITD, Huebits, and NIT Trichy.
 - **Skills:** Categorized list covering Languages (Python, Java, SQL, C), Web Frameworks, Databases, Machine Learning (NLP, Sentence Transformers), Cloud (AWS, Azure), and Data Engineering (Apache Spark, Databricks).
 - **Projects:**
-  - **GuardianMail AI:** AI-powered Gmail threat intelligence & automated risk scoring platform.
+  - **GuardianMail AI:** AI-powered Gmail threat intelligence & automated risk scoring platform. [GitHub](https://github.com/mubashirhussen/GuardianMail-AI)
   - **Insta-Share:** Modern, interactive social media frontend application with authentication, home feeds, reels, and messaging. [Live Demo](https://instashare-olive.vercel.app) | [GitHub](https://github.com/mubashirhussen/Instashare)
-  - **AI Resume Screening System:** Semantic candidate matching and ranking using NLP, sentence embeddings, and NER.
-  - **E-Commerce Web Application:** Full-stack merchant platform with JWT auth and Stripe integration.
+  - **AI Resume Screening System:** Semantic candidate matching and ranking using NLP, sentence embeddings, and NER. [GitHub](https://github.com/mubashirhussen/resume_screening)
+  - **Tula's International School (TIS):** Modern animated and responsive editorial landing page redesign with Framer Motion. [Live Demo](https://tis-animation.vercel.app/) | [GitHub](https://github.com/mubashirhussen/TIS_animation)
+  - **WarehousePro:** Full-stack Smart Inventory & Warehouse Management System with React, Express, SQLite3 (WAL), and Google OAuth 2.0. [Live Demo](https://warehouse-pro-frontend.vercel.app/) | [GitHub](https://github.com/mubashirhussen/warehouse_pro)
 - **Certifications & Achievements:** Credentials and awards in DevOps, Google Cloud, and 6+ full-stack & AI projects.
 
 ---

@@ -220,7 +220,7 @@ export default function Projects() {
             More Projects
           </span>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {others.map((project, idx) => (
               <Reveal3D key={idx} delay={idx * 0.08} className="h-full">
                 <Tilt3DCard
@@ -231,7 +231,7 @@ export default function Projects() {
                     {/* Top metadata line */}
                     <div className="flex items-center justify-between pb-3 border-b border-slate-900 light:border-slate-100">
                       <span className="font-mono text-[9px] px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-accentTeal light:bg-slate-50 light:border-slate-200">
-                        Full Stack Development
+                        {project.category || 'Full Stack Development'}
                       </span>
                       <span className="font-mono text-[9px] text-slate-500">ID: 0{idx + 2}</span>
                     </div>
@@ -251,6 +251,26 @@ export default function Projects() {
                       </span>
                       <p className="line-clamp-2">{project.problem}</p>
                     </div>
+
+                    {/* Key Highlights preview */}
+                    {project.details && project.details.length > 0 && (
+                      <div className="space-y-1.5 pt-1">
+                        <span className="font-mono text-[9px] text-accentTeal uppercase font-semibold tracking-wider block">
+                          Highlights
+                        </span>
+                        <ul className="space-y-1">
+                          {project.details.slice(0, 3).map((point, pIdx) => (
+                            <li
+                              key={pIdx}
+                              className="flex items-start text-[11px] text-slate-400 light:text-slate-600 leading-snug"
+                            >
+                              <span className="w-1.5 h-1.5 rounded-full bg-accentTeal mt-1.5 mr-2 flex-shrink-0" />
+                              <span className="line-clamp-2">{point}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
 
                     {/* Tech stack badges */}
                     <div className="flex flex-wrap gap-1.5 pt-1">

@@ -8,7 +8,7 @@ export const portfolioData = {
     phone: "+91-7869298181",
     github: "https://github.com/mubashirhussen",
     linkedin: "https://www.linkedin.com/in/mubashir-hussen-sk-7b3453294/",
-    cvLink: "/Muba_resume.png",
+    cvLink: "/Sheik_Mubashir_Hussen_Resume.pdf",
     cvPdfName: "Sheik_Mubashir_Hussen_Resume.pdf",
     location: "Hyderabad, Telangana, India",
     summary: "Computer Science and Engineering graduate with specialized expertise in designing secure full-stack software architectures, responsive web systems, and intelligent machine learning integrations. Hands-on experience building production-ready applications with Python, React, and Node.js, combined with robust database design and secure deployment workflows."
@@ -50,6 +50,11 @@ export const portfolioData = {
       icon: "Brain"
     },
     {
+      category: "Testing & Debugging",
+      items: ["Unit Testing", "Debugging", "Code Optimization"],
+      icon: "Wrench"
+    },
+    {
       category: "Dev Tools",
       items: ["Git", "GitHub", "Postman", "VS Code", "Jupyter Notebook", "Docker"],
       icon: "Wrench"
@@ -75,12 +80,13 @@ export const portfolioData = {
         "SOC-Style Monitoring Dashboard: Rich visual panels monitoring inbox health, spam ratios, login activity, and suspicious attachment profiles.",
         "Zero Trust Access Control: Restricts access dynamically, featuring secure session management and enterprise-grade observability logs."
       ],
-      githubLink: "https://github.com/mubashirhussen",
+      githubLink: "https://github.com/mubashirhussen/GuardianMail-AI",
       liveLink: "#"
     },
     others: [
       {
         title: "Insta-Share",
+        category: "Frontend & React",
         subtitle: "Interactive Social Media Web Application",
         problem: "Build a modern, interactive social media web application with responsive UI components, user authentication flow, real-time-style feed, messaging, and multi-format media uploads.",
         tech: ["React.js", "JavaScript", "HTML5", "CSS3", "React Hooks", "React Router", "Responsive UI", "Component Architecture", "Vercel"],
@@ -88,6 +94,7 @@ export const portfolioData = {
         details: [
           "User Authentication UI: Login interface and user access flow with protected application experience.",
           "Home Feed & Stories: User stories and social media posts with like, comment, share, and save interactions.",
+          "Multilingual Toxic Content Detection: AI-powered moderation identifying profanity, abusive language, and inappropriate content before publishing comments and messages.",
           "Reels Section: Video/reel-style content feed with category-based presentation and engagement metrics (views, interactions).",
           "Direct Messaging: Conversation list, individual chat interface, message composition, and online/active user status.",
           "Notifications: User interaction notifications and activity updates.",
@@ -100,6 +107,7 @@ export const portfolioData = {
       },
       {
         title: "AI Resume Screening System",
+        category: "AI / NLP Pipeline",
         problem: "Automate manual resume screening and improve candidate ranking accuracy dynamically against shifting job specifications.",
         tech: ["Python", "NLP", "Machine Learning", "Sentence Transformers", "all-mpnet-base-v2", "TF-IDF", "Cosine Similarity", "NER", "MySQL"],
         description: "An intelligent resume processing pipeline that parses documents, extracts candidate information, and ranks them against job requirements using semantic vector spaces.",
@@ -109,21 +117,39 @@ export const portfolioData = {
           "Testing & Validation Pipeline: Runs strict schema validation on extracted data to guarantee high pipeline data quality.",
           "Missing Skills Gap Analysis: Analyzes resumes against Job Descriptions and highlights missing keywords or credentials."
         ],
-        githubLink: "https://github.com/mubashirhussen",
+        githubLink: "https://github.com/mubashirhussen/resume_screening",
         liveLink: "#"
       },
       {
-        title: "E-Commerce Web Application (MERN)",
-        problem: "Provide a scalable full-stack merchant solution with safe transactions and responsive media processing.",
-        tech: ["MongoDB", "Express.js", "React", "Node.js", "Stripe API", "Cloudinary", "JWT Authentication"],
-        description: "A premium shopping platform offering dynamic inventory management, secure payments, and role-based permissions.",
+        title: "Tula's International School (TIS)",
+        category: "Frontend & Motion",
+        problem: "Redesign Tula's International School's web presence with a modern editorial layout, smooth scroll-triggered animations, custom cursor, and full accessibility support.",
+        tech: ["React.js", "Vite", "Framer Motion", "JavaScript (ES6+)", "CSS3", "Responsive Design"],
+        description: "A modern, animated and responsive landing page redesign for Tula's International School (TIS), Dehradun, combining editorial typography with fluid Framer Motion interactions and minimal dependencies.",
         details: [
-          "Role-Based Routing: Dedicated dashboards and management routes for Admins vs. Users.",
-          "Payment Processing: Integrates Stripe API with custom secure webhooks to handle payments and order state updates.",
-          "Media CDN Integration: Employs Cloudinary for high-performance image uploads, optimizations, and delivery."
+          "Animated Hero & Custom Cursor: Interactive hero showcase paired with a custom mouse cursor and live scroll progress indicator.",
+          "Scroll-Triggered Animations: Smooth reveal transitions, animated statistics, and prefers-reduced-motion accessibility support.",
+          "Dark / Light Theme Switcher: Dynamic theme toggling with modern editorial green/yellow accents and rounded media frames.",
+          "Responsive Showcase Sections: Dedicated responsive sports section, student testimonials, admissions CTA, and mobile navigation."
         ],
-        githubLink: "",
-        liveLink: "#"
+        githubLink: "https://github.com/mubashirhussen/TIS_animation",
+        liveLink: "https://tis-animation.vercel.app/"
+      },
+      {
+        title: "WarehousePro",
+        category: "Full Stack & SQLite",
+        problem: "Track inbound shipments, outbound dispatches, multi-warehouse capacity, and predictive restocking with strict ACID transactions and zero-negative stock enforcement.",
+        tech: ["React 19", "Node.js", "Express.js", "SQLite3", "Google OAuth 2.0", "Vite", "Vanilla CSS"],
+        description: "A full-stack Smart Inventory and Warehouse Management System engineered with React, Node.js, Express, and persistent SQLite (WAL mode) featuring ACID transactional integrity, role-based scoping, and barcode scanning.",
+        details: [
+          "Zero-Floor Stock Safeguard: Atomic SQLite transactions with WAL mode strictly prevent negative inventory levels during dispatches and transfers.",
+          "Google OAuth 2.0 & Role Scoping: Real-time Admin, Manager, and Staff role switching dynamically adapts KPIs, permissions, and workflows.",
+          "Auto-Stocking PO Lifecycle: Interactive Purchase Order builder that atomically increments warehouse inventory and logs Stock IN movements upon receipt.",
+          "Predictive Restocking & Analytics: Evaluates burn-rate velocity to forecast stockout runways, valuation reports, and CSV/printable audit exports.",
+          "Barcode Scanner & Live Telemetry: Optical scanner simulation for 1-click intake/dispatch, shelf labels, and real-time IoT stock event streams."
+        ],
+        githubLink: "https://github.com/mubashirhussen/warehouse_pro",
+        liveLink: "https://warehouse-pro-frontend.vercel.app/"
       }
     ]
   },
@@ -223,9 +249,14 @@ export const portfolioData = {
       description: "Advanced to final selection in a competitive national-level hackathon for developing automated CI/CD and serverless hosting stacks."
     },
     {
+      title: "Gold Certificate in CCBP 4.0 Intensive",
+      subtitle: "FutureSkills Prime & Nasscom",
+      description: "Earned the Gold Certificate in CCBP 4.0 Intensive from FutureSkills Prime and Nasscom for full-stack and software engineering proficiency."
+    },
+    {
       title: "6+ Full-Stack & AI Projects",
       subtitle: "Production Web & AI Systems",
-      description: "Architected and delivered 6+ end-to-end applications spanning Generative AI threat intelligence, interactive React platforms, NLP resume ranking, and MERN e-commerce systems."
+      description: "Architected and delivered 6+ end-to-end applications spanning Generative AI threat intelligence, interactive React platforms, NLP resume ranking, animated school redesigns, and SQLite warehouse management."
     }
   ]
 };

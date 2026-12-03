@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import {
   Mail,
@@ -32,11 +32,23 @@ export default function Contact() {
     message: '',
   });
 
-  const [lastSubmitted, setLastSubmitted] = useState(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const resetTimerRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (resetTimerRef.current) {
+        clearTimeout(resetTimerRef.current);
+      }
+    };
+  }, []);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
+    if (status.type === 'success') {
+      if (resetTimerRef.current) clearTimeout(resetTimerRef.current);
+      setStatus({ type: '', message: '' });
+    }
     setFormData((prev) => ({
       ...prev,
       [name]: value,
@@ -205,17 +217,20 @@ export default function Contact() {
     }
 
     if (emailDelivered) {
-      setLastSubmitted(trimmed);
-      setStatus({
-        type: 'success',
-        message: `Thank you, ${trimmed.name}! Email notification with your details has been sent to ${email}.`,
-      });
       setFormData({
         name: '',
         email: '',
         subject: '',
         message: '',
       });
+      setStatus({
+        type: 'success',
+        message: 'Thank you! Your message has been sent successfully.',
+      });
+      if (resetTimerRef.current) clearTimeout(resetTimerRef.current);
+      resetTimerRef.current = setTimeout(() => {
+        setStatus({ type: '', message: '' });
+      }, 3500);
     } else {
       const mailtoSubject = encodeURIComponent(`[Portfolio Inquiry] ${trimmed.subject}`);
       const mailtoBody = encodeURIComponent(
@@ -388,27 +403,6 @@ export default function Contact() {
                         <AlertCircle size={16} className="mr-2.5 mt-0.5 flex-shrink-0" />
                       )}
                       <span>{status.message}</span>
-                    </div>
-                  )}
-
-                  {/* Submitted Details Summary Receipt */}
-                  {lastSubmitted && status.type === 'success' && (
-                    <div className="p-3.5 rounded-xl bg-slate-900/70 border border-emerald-500/20 text-xs text-slate-300 space-y-1 light:bg-emerald-50 light:border-emerald-200 light:text-slate-700">
-                      <span className="font-mono text-[10px] uppercase tracking-wider text-emerald-400 font-semibold block">
-                        Email Notification Summary
-                      </span>
-                      <p>
-                        <strong className="text-white light:text-slate-900">From:</strong>{' '}
-                        {lastSubmitted.name} ({lastSubmitted.email})
-                      </p>
-                      <p>
-                        <strong className="text-white light:text-slate-900">Subject:</strong>{' '}
-                        {lastSubmitted.subject}
-                      </p>
-                      <p className="line-clamp-2">
-                        <strong className="text-white light:text-slate-900">Message:</strong>{' '}
-                        {lastSubmitted.message}
-                      </p>
                     </div>
                   )}
 
