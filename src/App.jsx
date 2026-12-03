@@ -8,6 +8,7 @@ import Experience from './components/Experience';
 import Certifications from './components/Certifications';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import TechnologyBackground from './components/TechnologyBackground';
 import './App.css';
 
 function App() {
@@ -28,8 +29,11 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen text-slate-100 font-sans transition-colors duration-300 light:text-slate-800 bg-darkBg light:bg-lightBg">
-      {/* Dynamic Navigation */}
+    <div className="relative min-h-screen text-slate-100 font-sans transition-colors duration-300 light:text-slate-800 bg-darkBg light:bg-lightBg overflow-x-clip">
+      {/* Futuristic 3D Floating Technology & Particle Universe */}
+      <TechnologyBackground darkMode={darkMode} />
+
+      {/* Dynamic Navigation with Scroll Progress */}
       <Navbar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
 
       {/* Main Single Page Sections */}

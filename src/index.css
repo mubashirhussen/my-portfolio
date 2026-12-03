@@ -6,9 +6,14 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
   }
   body {
     @apply transition-colors duration-300 font-sans antialiased bg-darkBg text-slate-300;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
   }
   body.light {
     @apply bg-lightBg text-slate-700;
@@ -95,4 +100,228 @@
 }
 .light .text-shadow-glow {
   text-shadow: none;
+}
+
+/* 3D Perspective & Spatial Depth Helpers */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.perspective-1200 {
+  perspective: 1200px;
+}
+.depth-20 {
+  transform: translateZ(20px);
+}
+.depth-40 {
+  transform: translateZ(40px);
+}
+.depth-60 {
+  transform: translateZ(60px);
+}
+
+@keyframes orbitSpin3D {
+  0% {
+    transform: rotateX(68deg) rotateY(-14deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateY(-14deg) rotateZ(360deg);
+  }
+}
+
+@keyframes orbitSpin3DReverse {
+  0% {
+    transform: rotateX(72deg) rotateY(22deg) rotateZ(360deg);
+  }
+  100% {
+    transform: rotateX(72deg) rotateY(22deg) rotateZ(0deg);
+  }
+}
+
+.orbit-ring-3d {
+  animation: orbitSpin3D 14s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.orbit-ring-3d-reverse {
+  animation: orbitSpin3DReverse 19s linear infinite;
+  transform-style: preserve-3d;
+}
+
+@keyframes float3D {
+  0%, 100% {
+    transform: translate3d(0, 0, 45px);
+  }
+  50% {
+    transform: translate3d(0, -10px, 65px);
+  }
+}
+
+.float-3d-badge {
+  animation: float3D 4.5s ease-in-out infinite;
+}
+
+@keyframes scanlineSweep {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateY(450%);
+    opacity: 0;
+  }
+}
+
+.holo-scanline {
+  animation: scanlineSweep 4.5s ease-in-out infinite;
+}
+
+@keyframes shimmerGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: shimmerGradient 5s ease infinite;
+}
+
+/* Smooth Full-Viewport Roaming Animations for Background Technology Nodes */
+@keyframes roamRightWave {
+  0% {
+    transform: translate3d(0vw, 0vh, 0) rotate(-1.5deg);
+  }
+  25% {
+    transform: translate3d(26vw, -9vh, 0) rotate(1deg);
+  }
+  50% {
+    transform: translate3d(58vw, 6vh, 0) rotate(1.8deg);
+  }
+  75% {
+    transform: translate3d(28vw, 13vh, 0) rotate(-0.8deg);
+  }
+  100% {
+    transform: translate3d(0vw, 0vh, 0) rotate(-1.5deg);
+  }
+}
+
+@keyframes roamLeftWave {
+  0% {
+    transform: translate3d(0vw, 0vh, 0) rotate(1.5deg);
+  }
+  25% {
+    transform: translate3d(-26vw, 10vh, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(-58vw, -7vh, 0) rotate(-1.8deg);
+  }
+  75% {
+    transform: translate3d(-24vw, -14vh, 0) rotate(0.8deg);
+  }
+  100% {
+    transform: translate3d(0vw, 0vh, 0) rotate(1.5deg);
+  }
+}
+
+@keyframes roamDiagonalDown {
+  0% {
+    transform: translate3d(0vw, 0vh, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(44vw, 36vh, 0) rotate(1.5deg);
+  }
+  100% {
+    transform: translate3d(0vw, 0vh, 0) rotate(-1deg);
+  }
+}
+
+@keyframes roamDiagonalUp {
+  0% {
+    transform: translate3d(0vw, 0vh, 0) rotate(1deg);
+  }
+  50% {
+    transform: translate3d(-44vw, -34vh, 0) rotate(-1.5deg);
+  }
+  100% {
+    transform: translate3d(0vw, 0vh, 0) rotate(1deg);
+  }
+}
+
+@keyframes roamFigureEight {
+  0% {
+    transform: translate3d(0vw, 0vh, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(28vw, -16vh, 0) rotate(1.4deg);
+  }
+  50% {
+    transform: translate3d(0vw, 4vh, 0) rotate(0deg);
+  }
+  75% {
+    transform: translate3d(-28vw, 16vh, 0) rotate(-1.4deg);
+  }
+  100% {
+    transform: translate3d(0vw, 0vh, 0) rotate(0deg);
+  }
+}
+
+@keyframes roamVerticalDrift {
+  0% {
+    transform: translate3d(0vw, 0vh, 0) rotate(-1deg);
+  }
+  33% {
+    transform: translate3d(20vw, 32vh, 0) rotate(1.2deg);
+  }
+  66% {
+    transform: translate3d(-16vw, 16vh, 0) rotate(-1.2deg);
+  }
+  100% {
+    transform: translate3d(0vw, 0vh, 0) rotate(-1deg);
+  }
+}
+
+@keyframes cardSheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.45;
+  }
+  45% {
+    transform: translateX(260%) skewX(-20deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(260%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+.tech-sheen {
+  animation: cardSheenSweep 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-float-node,
+  .tech-sheen,
+  .orbit-ring-3d,
+  .orbit-ring-3d-reverse,
+  .holo-scanline,
+  .float-3d-badge,
+  .animate-gradient-x {
+    animation: none !important;
+  }
 }

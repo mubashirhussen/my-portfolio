@@ -53,7 +53,7 @@ VITE_NTFY_TOPIC=mubashir_portfolio_contact
   - **Insta-Share:** Modern, interactive social media frontend application with authentication, home feeds, reels, and messaging. [Live Demo](https://instashare-olive.vercel.app) | [GitHub](https://github.com/mubashirhussen/Instashare)
   - **AI Resume Screening System:** Semantic candidate matching and ranking using NLP, sentence embeddings, and NER.
   - **E-Commerce Web Application:** Full-stack merchant platform with JWT auth and Stripe integration.
-- **Certifications & Achievements:** Credentials and awards in DevOps, Google Cloud, and 300+ DSA problem solutions.
+- **Certifications & Achievements:** Credentials and awards in DevOps, Google Cloud, and 6+ full-stack & AI projects.
 
 ---
 

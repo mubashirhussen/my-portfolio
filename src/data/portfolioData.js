@@ -2,14 +2,14 @@ export const portfolioData = {
   personal: {
     name: "Sheik Mubashir Hussen",
     title: "Computer Science Engineer",
-    subtitle: "Software Developer | Full Stack Development",
+    subtitle: "Software Developer | Full Stack & Generative AI Engineer",
     pitch: "Building scalable web systems, secure API layers, and intelligent full-stack applications with Python, React, SQL, and AI technologies.",
     email: "mubashirhussensk786@gmail.com",
     phone: "+91-7869298181",
     github: "https://github.com/mubashirhussen",
     linkedin: "https://www.linkedin.com/in/mubashir-hussen-sk-7b3453294/",
-    leetcode: "https://leetcode.com/mubashirhussen/",
     cvLink: "/Muba_resume.png",
+    cvPdfName: "Sheik_Mubashir_Hussen_Resume.pdf",
     location: "Hyderabad, Telangana, India",
     summary: "Computer Science and Engineering graduate with specialized expertise in designing secure full-stack software architectures, responsive web systems, and intelligent machine learning integrations. Hands-on experience building production-ready applications with Python, React, and Node.js, combined with robust database design and secure deployment workflows."
   },
@@ -18,7 +18,7 @@ export const portfolioData = {
       period: "2022 - 2026",
       degree: "B.Tech in Computer Science and Engineering",
       institution: "Sasi Institute of Technology and Engineering",
-      cgpa: "7.9 CGPA",
+      cgpa: "7.7 CGPA",
       details: "Focused on core software development, algorithms, databases, cloud architecture, and modern data engineering workflows."
     }
   ],
@@ -223,9 +223,9 @@ export const portfolioData = {
       description: "Advanced to final selection in a competitive national-level hackathon for developing automated CI/CD and serverless hosting stacks."
     },
     {
-      title: "300+ DSA Problems Solved",
-      subtitle: "LeetCode & Coding Platforms",
-      description: "Active coder solving complex data structures and algorithms challenges focusing on optimization, recursion, and search strategies."
+      title: "6+ Full-Stack & AI Projects",
+      subtitle: "Production Web & AI Systems",
+      description: "Architected and delivered 6+ end-to-end applications spanning Generative AI threat intelligence, interactive React platforms, NLP resume ranking, and MERN e-commerce systems."
     }
   ]
 };
